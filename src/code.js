@@ -240,6 +240,7 @@ const empresaMap = [
    { id: "80", keywords: ["STUDIO"] },
    { id: "81", keywords: ["PALLACIO"] },
    { id: "82", keywords: ["MIDIA", "MIDIA NINJA", "MIDIANINJA"] },
+   { id: "83", keywords: ["SICKDEPT"] },
   { id: "99", keywords: ["IZZY", "IZZY PRINT" , "IZZYPRINT"] }
 ];
 
